@@ -1,28 +1,28 @@
 class Sqlike < Formula
   desc "Deterministic SQL static analysis and query-equivalence checking"
   homepage "https://sqlike.com"
-  version "0.4.9"
+  version "0.4.10"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/orifisher2/sqlike/releases/download/cli-v0.4.9/sqlike-0.4.9-darwin-arm64.tar.gz"
-      sha256 "eaf61972e50c7b489100b3049eff85b69ce9525fd5ecf5c4cbe3c47ea0d8c368"
+      url "https://github.com/orifisher2/sqlike/releases/download/cli-v0.4.10/sqlike-0.4.10-darwin-arm64.tar.gz"
+      sha256 "8040bbb5fa61fdd7c97aa0015833dfcf1c97c4921abb2db049f61c032b137117"
     end
     on_intel do
-      url "https://github.com/orifisher2/sqlike/releases/download/cli-v0.4.9/sqlike-0.4.9-darwin-x64.tar.gz"
-      sha256 "88178d0223734ac498fdf8722b99caa1b9f93c96f3d238566c3a7cfea24fcb0e"
+      url "https://github.com/orifisher2/sqlike/releases/download/cli-v0.4.10/sqlike-0.4.10-darwin-x64.tar.gz"
+      sha256 "34bd6ca1e253be35be4af9d0848e895a442f08fc5a56d69819dd4bb51b5d31ed"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/orifisher2/sqlike/releases/download/cli-v0.4.9/sqlike-0.4.9-linux-arm64.tar.gz"
-      sha256 "a5d581cf40b7421a2317610b8ee609b0e1fe06207931b1b6118cf85bac43d8f1"
+      url "https://github.com/orifisher2/sqlike/releases/download/cli-v0.4.10/sqlike-0.4.10-linux-arm64.tar.gz"
+      sha256 "98db2b39e60208b03acb183951cebaadacc52b2faf4f9effd46ea52e70057d2d"
     end
     on_intel do
-      url "https://github.com/orifisher2/sqlike/releases/download/cli-v0.4.9/sqlike-0.4.9-linux-x64.tar.gz"
-      sha256 "50a4a0ac8c2108a0584c5e01864e34ed9ca42fb1b96c436b2e02f6a0df455790"
+      url "https://github.com/orifisher2/sqlike/releases/download/cli-v0.4.10/sqlike-0.4.10-linux-x64.tar.gz"
+      sha256 "aeb113c0365021d1207d7491017d40c29edaa6185ab5e1c197023e811764a523"
     end
   end
 
